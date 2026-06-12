@@ -15,7 +15,7 @@ function StudentCard(props){
         } else {
         skillLevel = "Advanced";
         }
-    
+    const x =
     return(
         <div className="student-card">
             <h1>{props.Name}</h1>
@@ -28,7 +28,7 @@ function StudentCard(props){
             <button onClick={() => setShowBio(false)}>Hide Bio</button>
             {showBio ? <p>{props.Bio}</p> : ""}
             <button onClick={() => setshowFavorit(true)}>⭐ Favorite Student</button>
-            {/* <button onClick={() => setshowFavorit(false)}> Remove Favorite </button> */}
+            <button onClick={() => setshowFavorit(false)}> Remove Favorite </button>
             {showFavorit ? <p>{props.favorite}</p> : ""}
             <Skills skill={props.Skills} />
         </div>
