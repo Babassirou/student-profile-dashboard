@@ -1,16 +1,7 @@
-# React + Vite
+**Short explanation of where they used props, state, conditional rendering, and .map().**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+An example where props was use in this project is in Studentcard.jsx. Whihc I passed variables like Name, Age, Course, Location, Bio nd skills. These varriable received data through props in the main.jsx.
+State is used in Counter.jsx where we sat some condition to increase, decrease and reset setCount through a trigger click. Once the click render, those condition would then take effect. 
+We have a couple example on where conditional rendering was used to display messages. Under StudentCard.jsx, we have two button that displays two opposite meesages. {showFavorit ? <p>{props.favorite}</p> : ""}
+The conditional rending will allow our code to display one of the message based on whihc condition was met. 
+Lastly, we have map() function under App.jsx. Out map function iterate through the Students array and prints out each student cards while listing their skills in an unordered list. the Skills are list inside the Student array. 
