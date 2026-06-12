@@ -15,7 +15,7 @@ function StudentCard(props){
         } else {
         skillLevel = "Advanced";
         }
-    const x =
+    
     return(
         <div className="student-card">
             <h1>{props.Name}</h1>
